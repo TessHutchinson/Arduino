@@ -1,6 +1,7 @@
+//LEDs will illuminate when > baseline + 2. More LEDs illuminating for every 2 degrees above the baseline temp.
+
 const int sensorPin = A0;
 const float baselineTemp = 20.0;
-
 
 void setup() {
   Serial.begin(9600); //opens serial port, 9600 speed that arduino will communicate
@@ -42,6 +43,6 @@ void loop() {
     digitalWrite(3, HIGH);
     digitalWrite(4, HIGH);
   }
-
+  delay(1);
   }
-}
+
